@@ -4,4 +4,4 @@ If you wish **to start discussion of a new Issue** related to www.sheinh.org wit
 
 * [www.sheinh.org visitor statistics](). <-- someone should edit this to work when they find the right link.
 
-While anyone with a GitHub account can add and discuss Issues, only [sunset-hill organization members](https://github.com/orgs/sunset-hill/people) may add or edit these Wiki Pages. To edit a page, just click the pencil icon, add or edit text or pages as you see fit, then click the save button. You can NOT cause harm. Every time you click **Save Page** the old page is stored away forever, retrievable with a couple clicks.
+While anyone with a GitHub account can add and discuss Issues, only [sunset-hill organization members](https://github.com/orgs/sunset-hill/people) may add or edit these Wiki Pages. To edit a page, just click the **Edit** button, edit text as you see fit, then click the **Save Page** button. You can NOT cause harm. Every time you click **Save Page** the old page is stored away forever, retrievable with a couple clicks.
