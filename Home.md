@@ -4,7 +4,7 @@
 
 * The Pages under this *Wiki* tab are for anything related to [the www.sheinh.org website](https://www.sheinh.org) or [this repository](https://github.com/sunset-hill/www.sheinh.org) that is NOT an *Issue* or a *Project*. Like *Issues* and *Projects*, the Pages here are NOT *part of* the www.sheinh.org website but rather are just related to it.
 
-* [How to work on the www.sheinh.org website](https://github.com/sunset-hill/www.sheinh.org/wiki/How_to_work_on_the_www.sheinhn.org_website).
+* [How to work on the www.sheinh.org website](https://github.com/sunset-hill/www.sheinh.org/wiki/How-to-work-on-the-www.sheinhn.org-website).
 
 * [www.sheinh.org visitor statistics](). <-- someone should edit this to work when they find the right link.
 
